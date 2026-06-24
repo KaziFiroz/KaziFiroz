@@ -9,3 +9,29 @@
 - 🌱 Currently learning Spring Boot and System Design
 - 💻 Building Java-based projects
 - 📚 Practicing Data Structures and Algorithms
+
+## Tech Stack
+
+**Languages**
+- Java
+- SQL
+- JavaScript
+- HTML
+- CSS
+
+**Frameworks & Libraries**
+- Spring Boot
+- React
+- Node.js
+- Express.js
+
+**Databases**
+- MySQL
+- PostgreSQL
+- MongoDB
+
+**Tools**
+- Git
+- GitHub
+- Maven
+- Postman
