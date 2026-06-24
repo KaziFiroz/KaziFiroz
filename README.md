@@ -41,3 +41,8 @@
 - Building backend applications using Java and Spring Boot
 - Strengthening Data Structures and Algorithms
 - Learning System Design fundamentals
+
+## Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/firoz-rahman-kazi/
+- HackerRank: https://www.hackerrank.com/profile/kazifirozrahman
