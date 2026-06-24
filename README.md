@@ -35,3 +35,9 @@
 - GitHub
 - Maven
 - Postman
+
+## Current Focus
+
+- Building backend applications using Java and Spring Boot
+- Strengthening Data Structures and Algorithms
+- Learning System Design fundamentals
