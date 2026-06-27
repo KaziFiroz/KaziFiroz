@@ -10,31 +10,22 @@
 - 💻 Building Java-based projects
 - 📚 Practicing Data Structures and Algorithms
 
-## Tech Stack
+## 💻 Tech Stack
 
-**Languages**
-- Java
-- SQL
-- JavaScript
-- HTML
-- CSS
+### Languages
+Java • SQL • JavaScript • HTML • CSS
 
-**Frameworks & Libraries**
-- Spring Boot
-- React
-- Node.js
-- Express.js
+### Backend
+Spring Boot • Node.js • Express.js
 
-**Databases**
-- MySQL
-- PostgreSQL
-- MongoDB
+### Frontend
+React.js
 
-**Tools**
-- Git
-- GitHub
-- Maven
-- Postman
+### Databases
+MySQL • PostgreSQL • MongoDB
+
+### Tools & Platforms
+Git • GitHub • Maven • Postman • Linux
 
 ## Current Focus
 
