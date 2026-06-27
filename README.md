@@ -33,7 +33,7 @@ Git • GitHub • Maven • Postman • Linux
 - Strengthening Data Structures and Algorithms
 - Learning System Design fundamentals
 
-## Connect With Me
+## 🤝 Connect With Me
 
-- LinkedIn: https://www.linkedin.com/in/firoz-rahman-kazi/
-- HackerRank: https://www.hackerrank.com/profile/kazifirozrahman
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/firoz-rahman-kazi/)
+[![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/kazifirozrahman)
